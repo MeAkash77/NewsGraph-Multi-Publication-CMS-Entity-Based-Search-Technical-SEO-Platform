@@ -1,0 +1,26 @@
+{
+  "name": "openpost-cli",
+  "version": "0.2.5",
+  "description": "Official CLI for OpenPost CMS — scaffold a headless Next.js blog in seconds — npx openpost-cli",
+  "bin": {
+    "openpost-cli": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "prompts": "^2.4.2",
+    "open": "^10.1.0",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/prompts": "^2.4.9",
+    "@types/node": "^22.0.0"
+  }
+}
