@@ -30,7 +30,7 @@
     "@prisma/adapter-pg": "^7.10.0",
     "@prisma/client": "^7.10.0",
     "@supabase/ssr": "^0.12.5",
-    "@supabase/supabase-js": "^2.112.4",
+    "@supabase/supabase-js": "^2.120.0",
     "@tiptap/core": "^2.25.0",
     "@tiptap/extension-character-count": "^2.27.2",
     "@tiptap/extension-color": "^2.25.0",
